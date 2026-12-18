@@ -58,7 +58,7 @@
         "laminas/laminas-validator": "Laminas\\Validator component",
         "mongodb/mongodb": "If you want to use the MongoDB session save handler"
     },
-    "replace": {
+    "provide": {
         "laminas/laminas-session": "2.26.1"
     },
     "autoload": {
@@ -87,6 +87,7 @@
     },
     "conflict": {
         "zendframework/zend-session": "*",
-        "amphp/amp":"<2.6.4"
+        "amphp/amp":"<2.6.4",
+        "laminas/laminas-session": "*"
     }
 }
