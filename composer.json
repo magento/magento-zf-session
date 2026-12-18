@@ -1,5 +1,5 @@
 {
-    "name": "laminas/laminas-session",
+    "name": "magento/magento-zf-session",
     "description": "Object-oriented interface to PHP sessions and storage",
     "license": "BSD-3-Clause",
     "keywords": [
@@ -57,6 +57,9 @@
         "laminas/laminas-servicemanager": "Laminas\\ServiceManager component",
         "laminas/laminas-validator": "Laminas\\Validator component",
         "mongodb/mongodb": "If you want to use the MongoDB session save handler"
+    },
+    "replace": {
+        "laminas/laminas-session": "2.26.1"
     },
     "autoload": {
         "psr-4": {
